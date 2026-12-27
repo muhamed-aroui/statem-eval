@@ -69,6 +69,53 @@ the baseline look worse than it is.
 **Earlier runs:** the other `results*/` and `figures*/` folders, `analysis/` and `report/` cover previous runs, not the
 results above. Raw trial logs (`results*/raw/`) are not in the repo because of their size.
 
+## Layout
+```
+research/
+├── README.md                     this file
+├── report/technical_report.md    full report (method, results, error analysis, limitations)
+├── analysis/
+│   ├── findings.md               answers to the research questions (Haiku pilot)
+│   ├── deepseek_findings.md      DeepSeek-V4.1-Flash replication + integrity audit
+│   ├── benchmark_feasibility.md  task selection and exclusions
+│   └── supporting/tb21_meta.txt  per-task metadata dump
+├── linkedin/posts.md             two LinkedIn drafts + recommended visuals
+├── configs/
+│   ├── experiment.json           tasks, arms, seeds, model, timeouts, limits
+│   ├── providers.json            DeepSeek endpoint, model id, prices (key read from ~/.config, never stored)
+│   ├── runbook_tb_generic.yaml   StateM runbook used in the StateM arm
+│   ├── arms/                     prompt add-ons (common note, soft plan, StateM instructions)
+│   └── environment.md            hardware / software versions
+├── data/
+│   ├── README.md                 dataset documentation, splits, leakage controls
+│   └── fetch_tasks.sh            fetches TB 2.1 @ 12b7565 (not shipped)
+├── harness/
+│   ├── run_trial.py              one trial: container → agent → verifier → result.json
+│   ├── run_all.py                randomized, resumable scheduler
+│   ├── route_hook.py             PreToolUse hook: routes Bash into the container (fails closed)
+│   ├── analyze.py                metrics, bootstrap CIs, McNemar/Wilcoxon, figures
+│   ├── reparse.py                re-derives agent metrics from saved streams
+│   ├── trace.py                  human-readable trajectory of one trial
+│   ├── integrity_audit.py        flags benchmark-source fetches / container-boundary probes; adjusted stats
+│   ├── cross_model.py            figures/cross_model_comparison.png
+│   └── ds_balance.py             DeepSeek balance snapshots (realized cost)
+├── scripts/
+│   ├── setup_env.sh              venv + StateM @51e4ae5 + TB tasks
+│   ├── build_images.sh           native arm64 task images
+│   └── make_softplan.py          renders the runbook as the soft-plan text
+├── experiments/statem_overhead/  CLI latency benchmark + StateM test-suite output
+├── results/
+│   ├── metrics.csv               one row per trial
+│   ├── summary.json              aggregates, CIs, paired tests
+│   ├── tables.md                 comparison tables
+│   ├── denials_by_trial.json     safety vs harness denials per trial
+│   ├── raw/<task>__<arm>__s<k>/  prompt, agent stream, StateM history, verifier log, ctrf
+│   └── experiment_logs/          build / run / analysis logs
+├── results_deepseek/             same layout as results/, DeepSeek run (+ integrity_flags.json, integrity_adjusted.md)
+├── figures/                      performance, ablation, per-task, efficiency, failures, final states, cross-model
+└── figures_deepseek/             the same figure set for the DeepSeek run
+```
+
 ## Reproduce
 
 You need Docker, [`uv`](https://docs.astral.sh/uv/), and a logged-in Claude Code CLI. The original runs used an Apple M1
