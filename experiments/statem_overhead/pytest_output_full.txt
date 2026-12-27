@@ -1,0 +1,40 @@
+_ GitWebserverDeployFamilyTest.test_deepseek_adapter_validates_and_rewrites_only_the_catalog_path _
+
+self = <test_git_webserver_deploy_family.GitWebserverDeployFamilyTest testMethod=test_deepseek_adapter_validates_and_rewrites_only_the_catalog_path>
+
+    def test_deepseek_adapter_validates_and_rewrites_only_the_catalog_path(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            config = root / "config.toml"
+            models = root / "models.json"
+            config.write_text(
+                'model_provider = "deepseek"\n'
+                'model_catalog_json = "/host/private/models.json"\n'
+                '[model_providers.deepseek]\n'
+                'base_url = "https://api.deepseek.com/"\n'
+                'wire_api = "responses"\n'
+                'experimental_bearer_token = "redacted-test-token"\n',
+                encoding="utf-8",
+            )
+            models.write_text(
+                json.dumps(
+                    {"models": [{"slug": "deepseek-v4-flash"}]},
+                    sort_keys=True,
+                ),
+                encoding="utf-8",
+            )
+            adapter = DeepSeekGitWebserverDeployFamilyStatemCodex.__new__(
+                DeepSeekGitWebserverDeployFamilyStatemCodex
+            )
+            adapter._deepseek_config = config
+            adapter._deepseek_models = models
+            adapter._validate_deepseek_config()
+            rendered = adapter._container_config_text(config.read_text(encoding="utf-8"))
+>           self.assertIn('model_catalog_json = "/tmp/codex-home/models.json"', rendered)
+E           AssertionError: 'model_catalog_json = "/tmp/codex-home/models.json"' not found in 'model_provider = "deepseek"\nmodel_catalog_json = "/installed-agent/codex-home/models.json"\n[model_providers.deepseek]\nbase_url = "https://api.deepseek.com/"\nwire_api = "responses"\nexperimental_bearer_token = "redacted-test-token"\n'
+
+tests/test_git_webserver_deploy_family.py:640: AssertionError
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_deepseek_server_readiness_subset.py:68: full private policy adapter is not part of the public subset
+SKIPPED [1] tests/test_windows_compat.py:109: requires Windows NUL stdin semantics
+1 failed, 63 passed, 2 skipped, 22 subtests passed in 6.09s

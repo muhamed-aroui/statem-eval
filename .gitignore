@@ -1,0 +1,10 @@
+data/terminal-bench-2-1
+third_party/
+__pycache__/
+*.pyc
+
+
+.DS_Store
+.env*
+results*/raw/
+results*/_*/

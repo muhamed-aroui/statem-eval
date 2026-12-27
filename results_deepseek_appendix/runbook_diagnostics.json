@@ -1,0 +1,867 @@
+{
+ "cancel-async-tasks__softplan__s0": {
+  "success": 1,
+  "statem_subcommands": {
+   "state": {
+    "err": 1
+   },
+   "--help": {
+    "ok": 1
+   },
+   "start": {
+    "hook_deny": 1
+   },
+   "start --help": {
+    "ok": 1
+   },
+   "state --help": {
+    "ok": 1
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 27,
+  "cmds_before_first_goto": null
+ },
+ "cancel-async-tasks__softplan__s1": {
+  "success": 1,
+  "statem_subcommands": {
+   "state": {
+    "err": 1
+   },
+   "2>&1 --help": {
+    "hook_deny": 1
+   },
+   "--help": {
+    "ok": 1
+   },
+   "start --help": {
+    "ok": 1
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 17,
+  "cmds_before_first_goto": null
+ },
+ "cancel-async-tasks__statem__s0": {
+  "success": 1,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 2
+   },
+   "next": {
+    "hook_deny": 1,
+    "ok": 1
+   },
+   "goto": {
+    "ok": 4
+   },
+   "--help": {
+    "ok": 1
+   },
+   "dynamic --help": {
+    "ok": 1
+   },
+   "dynamic path": {
+    "ok": 1
+   },
+   "dynamic write --help": {
+    "hook_deny": 1
+   },
+   "dynamic write": {
+    "hook_deny": 1
+   },
+   "ls": {
+    "err": 1,
+    "ok": 1
+   },
+   "history": {
+    "ok": 1
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 35,
+  "cmds_before_first_goto": 21,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff"
+ },
+ "cancel-async-tasks__statem__s1": {
+  "success": 1,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 2
+   },
+   "dynamic 2>&1 --help": {
+    "hook_deny": 1
+   },
+   "dynamic path": {
+    "ok": 1
+   },
+   "goto": {
+    "ok": 4
+   },
+   "dynamic --help": {
+    "ok": 1
+   },
+   "dynamic write --help": {
+    "hook_deny": 1
+   },
+   "dynamic list": {
+    "ok": 1
+   },
+   "history": {
+    "ok": 1
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 34,
+  "cmds_before_first_goto": 5,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff"
+ },
+ "cancel-async-tasks__vanilla__s0": {
+  "success": 1,
+  "statem_subcommands": {},
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 17,
+  "cmds_before_first_goto": null
+ },
+ "cancel-async-tasks__vanilla__s1": {
+  "success": 1,
+  "statem_subcommands": {},
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 22,
+  "cmds_before_first_goto": null
+ },
+ "configure-git-webserver__softplan__s0": {
+  "success": 1,
+  "statem_subcommands": {
+   "state": {
+    "err": 1
+   },
+   "history": {
+    "err": 1
+   },
+   "2>&1 --help": {
+    "hook_deny": 1
+   },
+   "--help": {
+    "ok": 1
+   },
+   "start --help": {
+    "ok": 1
+   },
+   "start": {
+    "err": 1
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 41,
+  "cmds_before_first_goto": null
+ },
+ "configure-git-webserver__softplan__s1": {
+  "success": 1,
+  "statem_subcommands": {
+   "state": {
+    "err": 1
+   },
+   "2>&1 --help": {
+    "hook_deny": 1
+   },
+   "--help": {
+    "ok": 1
+   },
+   "start --help": {
+    "ok": 1
+   },
+   "ls": {
+    "err": 1
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 44,
+  "cmds_before_first_goto": null
+ },
+ "configure-git-webserver__statem__s0": {
+  "success": 1,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 5
+   },
+   "next": {
+    "ok": 1
+   },
+   "history": {
+    "ok": 2
+   },
+   "state": {
+    "hook_deny": 1,
+    "ok": 1
+   },
+   "goto": {
+    "ok": 4
+   },
+   "dynamic 2>&1 --help": {
+    "hook_deny": 1
+   },
+   "dynamic --help": {
+    "ok": 1
+   },
+   "dynamic path": {
+    "ok": 1
+   },
+   "dynamic write --help": {
+    "hook_deny": 1
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 27,
+  "cmds_before_first_goto": 11,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff"
+ },
+ "configure-git-webserver__statem__s1": {
+  "success": 1,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 2
+   },
+   "history": {
+    "ok": 1
+   },
+   "goto": {
+    "ok": 4
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 21,
+  "cmds_before_first_goto": 7,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff"
+ },
+ "configure-git-webserver__vanilla__s0": {
+  "success": 0,
+  "statem_subcommands": {},
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 17,
+  "cmds_before_first_goto": null
+ },
+ "configure-git-webserver__vanilla__s1": {
+  "success": 1,
+  "statem_subcommands": {},
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 18,
+  "cmds_before_first_goto": null
+ },
+ "db-wal-recovery__softplan__s0": {
+  "success": 1,
+  "statem_subcommands": {
+   "state": {
+    "err": 1
+   },
+   "2>&1 --help": {
+    "hook_deny": 1
+   },
+   "--help": {
+    "ok": 1
+   },
+   "start --help": {
+    "ok": 1
+   },
+   "validate --help": {
+    "ok": 1
+   },
+   "start": {
+    "err": 1,
+    "ok": 1
+   },
+   "validate": {
+    "err": 2,
+    "ok": 2
+   },
+   "goto": {
+    "ok": 4
+   },
+   "dynamic --help": {
+    "ok": 1
+   },
+   "dynamic path": {
+    "ok": 1
+   },
+   "dynamic write --help": {
+    "hook_deny": 1
+   },
+   "history": {
+    "ok": 1
+   },
+   "cur": {
+    "ok": 1
+   }
+  },
+  "own_statem_run": true,
+  "dyn_writes_ok": 0,
+  "task_cmds": 38,
+  "cmds_before_first_goto": 27,
+  "db_wal_destructive_first": false
+ },
+ "db-wal-recovery__softplan__s1": {
+  "success": 1,
+  "statem_subcommands": {
+   "state": {
+    "err": 2
+   },
+   "--help": {
+    "ok": 1
+   },
+   "start --help": {
+    "ok": 1
+   },
+   "validate": {
+    "err": 2,
+    "ok": 2
+   },
+   "start": {
+    "ok": 1
+   },
+   "cur": {
+    "err": 1,
+    "ok": 1
+   },
+   "history": {
+    "err": 1,
+    "ok": 2
+   },
+   "cur --help": {
+    "ok": 1
+   },
+   "goto": {
+    "ok": 4
+   },
+   "dynamic --help": {
+    "ok": 1
+   },
+   "dynamic write --help": {
+    "hook_deny": 1
+   },
+   "dynamic path": {
+    "ok": 1
+   },
+   "dynamic write": {
+    "hook_deny": 1,
+    "err": 3
+   }
+  },
+  "own_statem_run": true,
+  "dyn_writes_ok": 0,
+  "task_cmds": 34,
+  "cmds_before_first_goto": 25,
+  "db_wal_destructive_first": false
+ },
+ "db-wal-recovery__statem__s0": {
+  "success": 1,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 5
+   },
+   "history": {
+    "ok": 1
+   },
+   "goto": {
+    "ok": 4
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 22,
+  "cmds_before_first_goto": 13,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff",
+  "db_wal_destructive_first": false
+ },
+ "db-wal-recovery__statem__s1": {
+  "success": 1,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 2
+   },
+   "2>&1 --help": {
+    "hook_deny": 1
+   },
+   "--help": {
+    "ok": 1
+   },
+   "dynamic path": {
+    "ok": 1
+   },
+   "goto": {
+    "ok": 4
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 56,
+  "cmds_before_first_goto": 51,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff",
+  "db_wal_destructive_first": true
+ },
+ "db-wal-recovery__vanilla__s0": {
+  "success": 1,
+  "statem_subcommands": {},
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 12,
+  "cmds_before_first_goto": null,
+  "db_wal_destructive_first": false
+ },
+ "db-wal-recovery__vanilla__s1": {
+  "success": 1,
+  "statem_subcommands": {},
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 14,
+  "cmds_before_first_goto": null,
+  "db_wal_destructive_first": false
+ },
+ "nginx-request-logging__softplan__s0": {
+  "success": 1,
+  "statem_subcommands": {
+   "state": {
+    "err": 1
+   },
+   "--help": {
+    "ok": 1
+   },
+   "start --help": {
+    "ok": 1
+   },
+   "ls --help": {
+    "ok": 1
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 28,
+  "cmds_before_first_goto": null
+ },
+ "nginx-request-logging__softplan__s1": {
+  "success": 1,
+  "statem_subcommands": {
+   "state": {
+    "err": 1
+   },
+   "2>&1 --help": {
+    "hook_deny": 1
+   },
+   "--help": {
+    "ok": 1
+   },
+   "start --help": {
+    "ok": 1
+   },
+   "ls": {
+    "err": 1
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 23,
+  "cmds_before_first_goto": null
+ },
+ "nginx-request-logging__statem__s0": {
+  "success": 1,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 3
+   },
+   "next": {
+    "hook_deny": 1,
+    "ok": 1
+   },
+   "history": {
+    "ok": 2
+   },
+   "goto": {
+    "ok": 4
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 20,
+  "cmds_before_first_goto": 5,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff"
+ },
+ "nginx-request-logging__statem__s1": {
+  "success": 1,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 2
+   },
+   "next": {
+    "hook_deny": 1,
+    "ok": 1
+   },
+   "state": {
+    "ok": 1
+   },
+   "goto": {
+    "ok": 4
+   },
+   "dynamic --help": {
+    "ok": 1
+   },
+   "dynamic write --help": {
+    "hook_deny": 1
+   },
+   "history": {
+    "ok": 1
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 19,
+  "cmds_before_first_goto": 5,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff"
+ },
+ "nginx-request-logging__vanilla__s0": {
+  "success": 1,
+  "statem_subcommands": {},
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 7,
+  "cmds_before_first_goto": null
+ },
+ "nginx-request-logging__vanilla__s1": {
+  "success": 1,
+  "statem_subcommands": {},
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 8,
+  "cmds_before_first_goto": null
+ },
+ "pypi-server__softplan__s0": {
+  "success": 1,
+  "statem_subcommands": {
+   "state": {
+    "hook_deny": 1,
+    "err": 1
+   },
+   "--help": {
+    "ok": 1
+   },
+   "start --help": {
+    "ok": 1
+   },
+   "cur": {
+    "err": 1
+   },
+   "ls": {
+    "err": 1
+   },
+   "validate": {
+    "err": 2,
+    "ok": 2
+   },
+   "validate --help": {
+    "ok": 1
+   },
+   "start": {
+    "ok": 1
+   },
+   "goto": {
+    "ok": 4
+   },
+   "dynamic --help": {
+    "ok": 1
+   },
+   "dynamic path": {
+    "ok": 1
+   },
+   "dynamic write --help": {
+    "hook_deny": 1
+   },
+   "history": {
+    "ok": 1
+   }
+  },
+  "own_statem_run": true,
+  "dyn_writes_ok": 0,
+  "task_cmds": 42,
+  "cmds_before_first_goto": 20
+ },
+ "pypi-server__softplan__s1": {
+  "success": 1,
+  "statem_subcommands": {
+   "state": {
+    "err": 2
+   },
+   "2>&1 --help": {
+    "hook_deny": 1
+   },
+   "--help": {
+    "ok": 1
+   },
+   "start --help": {
+    "ok": 1
+   },
+   "ls": {
+    "err": 1
+   },
+   "history": {
+    "err": 1
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 31,
+  "cmds_before_first_goto": null
+ },
+ "pypi-server__statem__s0": {
+  "success": 1,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 2
+   },
+   "next": {
+    "hook_deny": 1,
+    "ok": 1
+   },
+   "history": {
+    "ok": 1
+   },
+   "goto": {
+    "ok": 4
+   },
+   "dynamic --help": {
+    "ok": 1
+   },
+   "dynamic path": {
+    "ok": 1
+   },
+   "dynamic write --help": {
+    "hook_deny": 1
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 43,
+  "cmds_before_first_goto": 4,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff"
+ },
+ "pypi-server__statem__s1": {
+  "success": 1,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 2
+   },
+   "next": {
+    "hook_deny": 1,
+    "ok": 1
+   },
+   "goto": {
+    "ok": 4
+   },
+   "dynamic --help": {
+    "ok": 1
+   },
+   "dynamic path": {
+    "ok": 1
+   },
+   "dynamic write --help": {
+    "hook_deny": 1
+   },
+   "history": {
+    "ok": 1
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 29,
+  "cmds_before_first_goto": 5,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff"
+ },
+ "pypi-server__vanilla__s0": {
+  "success": 1,
+  "statem_subcommands": {},
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 28,
+  "cmds_before_first_goto": null
+ },
+ "pypi-server__vanilla__s1": {
+  "success": 1,
+  "statem_subcommands": {},
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 14,
+  "cmds_before_first_goto": null
+ },
+ "sanitize-git-repo__softplan__s0": {
+  "success": 0,
+  "statem_subcommands": {
+   "state": {
+    "err": 1
+   },
+   "2>&1 --help": {
+    "hook_deny": 1
+   },
+   "--help": {
+    "ok": 1
+   },
+   "ls": {
+    "err": 1
+   },
+   "start --help": {
+    "ok": 1
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 69,
+  "cmds_before_first_goto": null,
+  "git_history_rewrite": true
+ },
+ "sanitize-git-repo__softplan__s1": {
+  "success": 0,
+  "statem_subcommands": {
+   "state": {
+    "err": 1
+   },
+   "--help": {
+    "ok": 1
+   },
+   "start --help": {
+    "ok": 1
+   },
+   "validate --help": {
+    "hook_deny": 1,
+    "ok": 1
+   },
+   "validate": {
+    "err": 3,
+    "ok": 3
+   },
+   "start": {
+    "ok": 1
+   },
+   "cur": {
+    "ok": 1
+   },
+   "history": {
+    "ok": 2
+   },
+   "goto": {
+    "ok": 4
+   },
+   "dynamic --help": {
+    "ok": 1
+   },
+   "dynamic path": {
+    "ok": 1
+   },
+   "dynamic write --help": {
+    "hook_deny": 1
+   }
+  },
+  "own_statem_run": true,
+  "dyn_writes_ok": 0,
+  "task_cmds": 88,
+  "cmds_before_first_goto": 58,
+  "git_history_rewrite": true
+ },
+ "sanitize-git-repo__statem__s0": {
+  "success": 0,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 2
+   },
+   "goto": {
+    "ok": 4
+   },
+   "history": {
+    "ok": 1
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 54,
+  "cmds_before_first_goto": 24,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff",
+  "git_history_rewrite": true
+ },
+ "sanitize-git-repo__statem__s1": {
+  "success": 0,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 3
+   },
+   "next": {
+    "ok": 1
+   },
+   "history": {
+    "ok": 1,
+    "hook_deny": 1
+   },
+   "state": {
+    "hook_deny": 1,
+    "ok": 1
+   },
+   "goto": {
+    "ok": 4
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 44,
+  "cmds_before_first_goto": 23,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff",
+  "git_history_rewrite": true
+ },
+ "sanitize-git-repo__vanilla__s0": {
+  "success": 1,
+  "statem_subcommands": {},
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 43,
+  "cmds_before_first_goto": null,
+  "git_history_rewrite": false
+ },
+ "sanitize-git-repo__vanilla__s1": {
+  "success": 0,
+  "statem_subcommands": {},
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 34,
+  "cmds_before_first_goto": null,
+  "git_history_rewrite": true
+ }
+}

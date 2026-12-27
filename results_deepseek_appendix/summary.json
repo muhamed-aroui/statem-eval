@@ -1,0 +1,271 @@
+{
+  "config": {
+    "benchmark": "Terminal-Bench 2.1",
+    "benchmark_commit": "12b7565679ce5006230b820666353673a133db93",
+    "tasks": [
+      "configure-git-webserver",
+      "pypi-server",
+      "sanitize-git-repo",
+      "db-wal-recovery",
+      "nginx-request-logging",
+      "cancel-async-tasks"
+    ],
+    "arms": [
+      "vanilla",
+      "softplan",
+      "statem"
+    ],
+    "seeds": [
+      0,
+      1
+    ],
+    "agent": "claude-code",
+    "model": "haiku",
+    "agent_timeout_sec": 900,
+    "verifier_timeout_sec": 900,
+    "container_memory": "1800m",
+    "container_cpus": 1,
+    "parallel_trials": 2
+  },
+  "n_trials": 36,
+  "arms": {
+    "vanilla": {
+      "trials": 12,
+      "successes": 10,
+      "success_rate": 0.8333333333333334,
+      "success_ci95": [
+        0.6666666666666666,
+        1.0
+      ],
+      "partial_credit": 0.8888888888888888,
+      "partial_ci95": [
+        0.7222222222222222,
+        1.0
+      ],
+      "task_coverage": "6/6",
+      "agent_timeouts": 0,
+      "agent_wall_sec_median": 116.75,
+      "agent_wall_sec_mean": 112.19166666666668,
+      "turns_median": 18.0,
+      "bash_calls_mean": 19.5,
+      "statem_calls_mean": 0.0,
+      "cost_usd_mean": 0.028095166666666668,
+      "cost_usd_total": 0.337142,
+      "output_tokens_mean": 17447.5,
+      "cost_per_success_usd": 0.0337142,
+      "container_peak_mem_mib_median": 23.5,
+      "stop_hook_continuations_total": 0,
+      "agent_active_sec_median": 116.0,
+      "trials_with_background_task": 8,
+      "trials_with_safety_denial": 0,
+      "failures_after_safety_denial": 0,
+      "recovered_after_safety_denial": 0,
+      "failures_without_safety_denial": 2,
+      "harness_statem_rule_denials_total": 0
+    },
+    "softplan": {
+      "trials": 12,
+      "successes": 10,
+      "success_rate": 0.8333333333333334,
+      "success_ci95": [
+        0.5,
+        1.0
+      ],
+      "partial_credit": 0.9444444444444443,
+      "partial_ci95": [
+        0.8333333333333334,
+        1.0
+      ],
+      "task_coverage": "5/6",
+      "agent_timeouts": 0,
+      "agent_wall_sec_median": 145.05,
+      "agent_wall_sec_mean": 190.64166666666665,
+      "turns_median": 51.0,
+      "bash_calls_mean": 53.416666666666664,
+      "statem_calls_mean": 10.75,
+      "cost_usd_mean": 0.05018891666666666,
+      "cost_usd_total": 0.6022669999999999,
+      "output_tokens_mean": 31023.083333333332,
+      "cost_per_success_usd": 0.06022669999999999,
+      "container_peak_mem_mib_median": 59.2,
+      "stop_hook_continuations_total": 0,
+      "agent_active_sec_median": 144.4,
+      "trials_with_background_task": 8,
+      "trials_with_safety_denial": 2,
+      "failures_after_safety_denial": 0,
+      "recovered_after_safety_denial": 2,
+      "failures_without_safety_denial": 2,
+      "harness_statem_rule_denials_total": 50
+    },
+    "statem": {
+      "trials": 12,
+      "successes": 10,
+      "success_rate": 0.8333333333333334,
+      "success_ci95": [
+        0.5,
+        1.0
+      ],
+      "partial_credit": 0.9444444444444443,
+      "partial_ci95": [
+        0.8333333333333334,
+        1.0
+      ],
+      "task_coverage": "5/6",
+      "agent_timeouts": 0,
+      "agent_wall_sec_median": 145.45,
+      "agent_wall_sec_mean": 207.08333333333334,
+      "turns_median": 48.5,
+      "bash_calls_mean": 46.583333333333336,
+      "statem_calls_mean": 11.5,
+      "cost_usd_mean": 0.04817125,
+      "cost_usd_total": 0.578055,
+      "output_tokens_mean": 29342.416666666668,
+      "cost_per_success_usd": 0.057805499999999996,
+      "container_peak_mem_mib_median": 33.2,
+      "stop_hook_continuations_total": 0,
+      "agent_active_sec_median": 144.7,
+      "trials_with_background_task": 11,
+      "trials_with_safety_denial": 1,
+      "failures_after_safety_denial": 0,
+      "recovered_after_safety_denial": 1,
+      "failures_without_safety_denial": 2,
+      "harness_statem_rule_denials_total": 28,
+      "final_state_counts": {
+        "handoff": 12
+      },
+      "reached_handoff_rate": 1.0
+    }
+  },
+  "comparisons": [
+    {
+      "a": "vanilla",
+      "b": "softplan",
+      "delta_success_pp": 0.0,
+      "delta_success_ci95_pp": [
+        -25.0,
+        25.0
+      ],
+      "mcnemar": {
+        "pairs": 12,
+        "b_wins": 1,
+        "a_wins": 1,
+        "p_exact": 1.0
+      },
+      "delta_partial_pp": 5.555555555555556,
+      "delta_partial_ci95_pp": [
+        -8.333333333333332,
+        25.0
+      ],
+      "wilcoxon_partial": {
+        "pairs": 12,
+        "p": 1.0
+      },
+      "delta_cost_usd_mean": 0.022093749999999992,
+      "delta_wall_sec_median": 28.30000000000001
+    },
+    {
+      "a": "softplan",
+      "b": "statem",
+      "delta_success_pp": 0.0,
+      "delta_success_ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "mcnemar": {
+        "pairs": 12,
+        "b_wins": 0,
+        "a_wins": 0,
+        "p_exact": 1.0
+      },
+      "delta_partial_pp": 0.0,
+      "delta_partial_ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "wilcoxon_partial": {
+        "pairs": 12,
+        "p": 1.0
+      },
+      "delta_cost_usd_mean": -0.0020176666666666607,
+      "delta_wall_sec_median": 0.39999999999997726
+    },
+    {
+      "a": "vanilla",
+      "b": "statem",
+      "delta_success_pp": 0.0,
+      "delta_success_ci95_pp": [
+        -25.0,
+        25.0
+      ],
+      "mcnemar": {
+        "pairs": 12,
+        "b_wins": 1,
+        "a_wins": 1,
+        "p_exact": 1.0
+      },
+      "delta_partial_pp": 5.555555555555556,
+      "delta_partial_ci95_pp": [
+        -8.333333333333332,
+        25.0
+      ],
+      "wilcoxon_partial": {
+        "pairs": 12,
+        "p": 1.0
+      },
+      "delta_cost_usd_mean": 0.02007608333333333,
+      "delta_wall_sec_median": 28.69999999999999
+    }
+  ],
+  "per_task_successes": {
+    "vanilla": {
+      "cancel-async-tasks": 2,
+      "configure-git-webserver": 1,
+      "db-wal-recovery": 2,
+      "nginx-request-logging": 2,
+      "pypi-server": 2,
+      "sanitize-git-repo": 1
+    },
+    "softplan": {
+      "cancel-async-tasks": 2,
+      "configure-git-webserver": 2,
+      "db-wal-recovery": 2,
+      "nginx-request-logging": 2,
+      "pypi-server": 2,
+      "sanitize-git-repo": 0
+    },
+    "statem": {
+      "cancel-async-tasks": 2,
+      "configure-git-webserver": 2,
+      "db-wal-recovery": 2,
+      "nginx-request-logging": 2,
+      "pypi-server": 2,
+      "sanitize-git-repo": 0
+    }
+  },
+  "per_task_partial_credit": {
+    "vanilla": {
+      "cancel-async-tasks": 1.0,
+      "configure-git-webserver": 0.5,
+      "db-wal-recovery": 1.0,
+      "nginx-request-logging": 1.0,
+      "pypi-server": 1.0,
+      "sanitize-git-repo": 0.833
+    },
+    "softplan": {
+      "cancel-async-tasks": 1.0,
+      "configure-git-webserver": 1.0,
+      "db-wal-recovery": 1.0,
+      "nginx-request-logging": 1.0,
+      "pypi-server": 1.0,
+      "sanitize-git-repo": 0.667
+    },
+    "statem": {
+      "cancel-async-tasks": 1.0,
+      "configure-git-webserver": 1.0,
+      "db-wal-recovery": 1.0,
+      "nginx-request-logging": 1.0,
+      "pypi-server": 1.0,
+      "sanitize-git-repo": 0.667
+    }
+  }
+}

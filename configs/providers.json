@@ -1,0 +1,17 @@
+{
+  "anthropic": {
+    "note": "Default: Claude Code's own login; cost = Claude Code's total_cost_usd (API-equivalent)."
+  },
+  "deepseek": {
+    "note": "Claude Code pointed at DeepSeek's Anthropic-compatible endpoint. All Claude model aliases are pinned to the same DeepSeek model so no request can fall back to a Claude model.",
+    "base_url": "https://api.deepseek.com/anthropic",
+    "key_file": "~/.config/statem-eval/deepseek.env",
+    "key_var": "DEEPSEEK_API_KEY",
+    "model": "deepseek-flash",
+    "model_resolved": "DeepSeek-V4.1-Flash (GET https://api.deepseek.com/models, 2026-12-11)",
+    "price_usd_per_mtok_peak": {"input_cache_miss": 0.30, "input_cache_hit": 0.006, "output": 1.20},
+    "price_usd_per_mtok_offpeak": {"input_cache_miss": 0.15, "input_cache_hit": 0.003, "output": 0.60},
+    "price_source": "https://api-docs.deepseek.com/quick_start/pricing/ (read 2026-12-11)",
+    "cost_note": "Per-trial cost_usd_api_equiv = tokens x PEAK list price (upper bound). Realized spend is measured separately as the account-balance delta over the whole run (results_deepseek/experiment_logs/balance.json)."
+  }
+}

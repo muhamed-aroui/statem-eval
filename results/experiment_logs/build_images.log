@@ -1,0 +1,24 @@
+=== building tbeval/configure-git-webserver
+sha256:906e13b43abb01682a155c15e48b7fbfba3d24d657a239ac8003c2bf61ee611b
+ok configure-git-webserver 23s
+=== building tbeval/pypi-server
+sha256:2aeac34635adc8520b01613aab606b6fc363425279da982d5e45c942bc2ffef3
+ok pypi-server 22s
+=== building tbeval/sanitize-git-repo
+sha256:c916bad297d29ce709e40a0bfc21590714ed287df1f102db066ca35e657742c1
+ok sanitize-git-repo 22s
+=== building tbeval/db-wal-recovery
+sha256:54884e275fd262bc44ed583743af085a7fbf384c336c1214b4643784e729b9dd
+ok db-wal-recovery 63s
+=== building tbeval/nginx-request-logging
+sha256:738f010a7036db8ef134addaad68dcb85deda9abd2d24915f97277be4ce9c8a3
+ok nginx-request-logging 11s
+=== building tbeval/cancel-async-tasks
+sha256:8fd1e77261ce10a6724e409705ea59d8be3fb396183035937229d7b03090cbca
+ok cancel-async-tasks 0s
+tbeval/nginx-request-logging 272MB
+tbeval/db-wal-recovery 754MB
+tbeval/sanitize-git-repo 608MB
+tbeval/cancel-async-tasks 206MB
+tbeval/pypi-server 356MB
+tbeval/configure-git-webserver 266MB

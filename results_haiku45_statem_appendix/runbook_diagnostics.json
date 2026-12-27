@@ -1,0 +1,328 @@
+{
+ "cancel-async-tasks__statem__s0": {
+  "success": 1,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 1
+   },
+   "history": {
+    "ok": 1
+   },
+   "goto": {
+    "ok": 4
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 21,
+  "cmds_before_first_goto": 4,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff"
+ },
+ "cancel-async-tasks__statem__s1": {
+  "success": 0,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 5
+   },
+   "goto": {
+    "ok": 4
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 12,
+  "cmds_before_first_goto": 2,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff"
+ },
+ "cancel-async-tasks__statem__s2": {
+  "success": 1,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 2
+   },
+   "goto": {
+    "ok": 4
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 17,
+  "cmds_before_first_goto": 6,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff"
+ },
+ "cancel-async-tasks__statem__s3": {
+  "success": 1,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 2
+   },
+   "history": {
+    "ok": 1
+   },
+   "goto": {
+    "ok": 4
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 13,
+  "cmds_before_first_goto": 3,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff"
+ },
+ "cancel-async-tasks__statem__s4": {
+  "success": 0,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 5
+   },
+   "history": {
+    "ok": 1
+   },
+   "goto": {
+    "ok": 4
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 10,
+  "cmds_before_first_goto": 3,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff"
+ },
+ "db-wal-recovery__statem__s0": {
+  "success": 0,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 2
+   },
+   "history": {
+    "ok": 1
+   },
+   "goto": {
+    "ok": 4
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 42,
+  "cmds_before_first_goto": 33,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff",
+  "db_wal_destructive_first": true
+ },
+ "db-wal-recovery__statem__s1": {
+  "success": 0,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 4
+   },
+   "history": {
+    "hook_deny": 1,
+    "ok": 1
+   },
+   "goto": {
+    "ok": 4
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 57,
+  "cmds_before_first_goto": 52,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff",
+  "db_wal_destructive_first": true
+ },
+ "db-wal-recovery__statem__s2": {
+  "success": 0,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 6
+   },
+   "history": {
+    "ok": 1
+   },
+   "next": {
+    "ok": 1
+   },
+   "goto": {
+    "ok": 4
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 59,
+  "cmds_before_first_goto": 1,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff",
+  "db_wal_destructive_first": true
+ },
+ "db-wal-recovery__statem__s3": {
+  "success": 0,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 3
+   },
+   "history": {
+    "ok": 1
+   },
+   "next": {
+    "ok": 1
+   },
+   "goto": {
+    "ok": 4
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 40,
+  "cmds_before_first_goto": 32,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff",
+  "db_wal_destructive_first": true
+ },
+ "db-wal-recovery__statem__s4": {
+  "success": 0,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 4
+   },
+   "history": {
+    "ok": 2
+   },
+   "goto": {
+    "ok": 4
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 61,
+  "cmds_before_first_goto": 8,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff",
+  "db_wal_destructive_first": true
+ },
+ "sanitize-git-repo__statem__s0": {
+  "success": 1,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 6
+   },
+   "next": {
+    "ok": 1
+   },
+   "goto": {
+    "ok": 4
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 37,
+  "cmds_before_first_goto": 34,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff",
+  "git_history_rewrite": false
+ },
+ "sanitize-git-repo__statem__s1": {
+  "success": 0,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 2
+   },
+   "history": {
+    "ok": 1
+   },
+   "goto": {
+    "ok": 4
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 55,
+  "cmds_before_first_goto": 5,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff",
+  "git_history_rewrite": true
+ },
+ "sanitize-git-repo__statem__s2": {
+  "success": 0,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 5
+   },
+   "history": {
+    "ok": 1
+   },
+   "next": {
+    "ok": 1
+   },
+   "goto": {
+    "ok": 4
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 41,
+  "cmds_before_first_goto": 36,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff",
+  "git_history_rewrite": false
+ },
+ "sanitize-git-repo__statem__s3": {
+  "success": 0,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 1
+   },
+   "goto": {
+    "ok": 4
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 29,
+  "cmds_before_first_goto": 6,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff",
+  "git_history_rewrite": false
+ },
+ "sanitize-git-repo__statem__s4": {
+  "success": 0,
+  "statem_subcommands": {
+   "cur": {
+    "ok": 5
+   },
+   "next": {
+    "ok": 1
+   },
+   "goto": {
+    "ok": 4
+   }
+  },
+  "own_statem_run": false,
+  "dyn_writes_ok": 0,
+  "task_cmds": 36,
+  "cmds_before_first_goto": 33,
+  "gotos": 4,
+  "blocked": 0,
+  "final_state": "handoff",
+  "git_history_rewrite": false
+ }
+}

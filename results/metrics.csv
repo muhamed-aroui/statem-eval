@@ -1,0 +1,68 @@
+trial,task,arm,seed,model,reward,success,tests_passed,tests_total,verifier_error,agent_timed_out,agent_wall_sec,verify_wall_sec,agent_exit_subtype,agent_is_error,num_turns,permission_denials,cost_usd_api_equiv,input_tokens,output_tokens,cache_read_tokens,cache_write_tokens,container_peak_mem_mib,statem_final_state,prompt_chars,bash_calls,statem_calls,statem_goto_calls,stop_hook_continuations,assistant_messages,finished_at,background_tasks,agent_active_sec,result_events,safety_denials,harness_denials,first_safety_denied_cmd,partial
+cancel-async-tasks__softplan__s0,cancel-async-tasks,softplan,0,haiku,1.0,1,6,6,,False,34.7,24.1,success,False,7,0,0.0050949,14,6046,65110,7097,22.3,,4085,6,0,0,0,16,2026-12-11T12:13:38,0,33.8,1,0,0,,1.0
+cancel-async-tasks__softplan__s1,cancel-async-tasks,softplan,1,haiku,1.0,1,6,6,,False,76.6,22.5,success,False,12,0,0.011899789999999999,22,13741,139949,18138,2.7,,4085,11,0,0,0,30,2026-12-11T12:10:27,0,75.9,1,0,0,,1.0
+cancel-async-tasks__statem__s0,cancel-async-tasks,statem,0,haiku,1.0,1,6,6,,False,39.1,21.6,success,False,19,1,0.007814709999999999,32,7531,164081,12026,27.5,handoff,2335,18,9,4,0,24,2026-12-11T11:58:12,0,38.2,1,0,1,,1.0
+cancel-async-tasks__statem__s1,cancel-async-tasks,statem,1,haiku,1.0,1,6,6,,False,177.3,22.2,success,False,22,1,0.010017540000000002,42,9401,248864,14121,31.2,handoff,2335,21,8,4,0,37,2026-12-11T12:06:01,1,176.1,1,0,1,,1.0
+cancel-async-tasks__vanilla__s0,cancel-async-tasks,vanilla,0,haiku,1.0,1,6,6,,False,163.7,23.6,success,False,9,0,0.00698595,18,8201,90225,9907,34.6,,1132,8,0,0,0,22,2026-12-11T12:17:22,1,163.0,1,0,0,,1.0
+cancel-async-tasks__vanilla__s1,cancel-async-tasks,vanilla,1,haiku,1.0,1,6,6,,False,18.7,22.5,success,False,3,0,0.00261768,6,3259,16438,4116,20.9,,1132,2,0,0,0,6,2026-12-11T12:03:26,0,18.2,1,0,0,,1.0
+configure-git-webserver__softplan__s0,configure-git-webserver,softplan,0,haiku,1.0,1,1,1,,False,67.5,13.9,success,False,13,0,0.008821830000000001,26,9807,145793,12289,130.2,,3999,12,0,0,0,36,2026-12-11T12:04:49,1,67.1,1,0,0,,1.0
+configure-git-webserver__softplan__s1,configure-git-webserver,softplan,1,haiku,1.0,1,1,1,,False,798.4,15.6,success,False,19,0,0.014550730000000001,40,14758,271553,22261,164.4,,3999,17,0,0,0,52,2026-12-11T12:02:40,2,231.0,2,0,0,,1.0
+configure-git-webserver__statem__s0,configure-git-webserver,statem,0,haiku,1.0,1,1,1,,False,68.8,13.4,success,False,23,2,0.009741769999999999,42,8724,253037,14226,182.4,handoff,2249,22,9,4,0,34,2026-12-11T12:11:50,1,67.9,1,0,2,,1.0
+configure-git-webserver__statem__s1,configure-git-webserver,statem,1,haiku,1.0,1,1,1,,False,69.6,15.1,success,False,21,2,0.008121380000000001,42,6789,233488,11939,122.5,handoff,2249,20,10,4,0,31,2026-12-11T11:59:38,1,68.6,1,0,2,,1.0
+configure-git-webserver__vanilla__s0,configure-git-webserver,vanilla,0,haiku,1.0,1,1,1,,False,41.6,14.8,success,False,6,0,0.00351968,12,3932,40828,5721,134.3,,1046,5,0,0,0,16,2026-12-11T11:57:10,1,40.6,1,0,0,,1.0
+configure-git-webserver__vanilla__s1,configure-git-webserver,vanilla,1,haiku,1.0,1,1,1,,False,50.8,17.3,success,False,6,0,0.00389683,12,4730,41983,5554,109.5,,1046,5,0,0,0,17,2026-12-11T12:02:44,1,50.0,1,0,0,,1.0
+db-wal-recovery__softplan__s0,db-wal-recovery,softplan,0,haiku,0.0,0,0,7,,False,27.7,16.4,success,False,8,1,0.004633979999999999,16,5154,70038,6775,2.2,,4206,7,0,0,0,20,2026-12-11T12:12:12,0,26.7,1,1,0,"rm -f /app/main.db-shm && python3 -I -c ""
+d=open('/tmp/main.db-wal.bak','rb').read()
+open('/app/main.db-wal','wb').write(bytes(b^0x42 for b in d))
+"" && cd /app && python3 -I -c ""
+import sqlite3, json
+con=sqlite3.connect('file:/app/main.db?mode=ro', uri=True)
+rows=con.execute('select id,name,value fr",0.0
+db-wal-recovery__softplan__s1,db-wal-recovery,softplan,1,haiku,0.0,0,0,7,,False,34.8,19.5,success,False,9,1,0.006596329999999999,18,7009,86163,11142,6.5,,4206,8,0,0,0,23,2026-12-11T12:07:34,0,34.1,1,1,0,"cp /tmp/walwork/decoded.wal /app/main.db-wal && rm -f /app/main.db-shm && python3 -I -c ""
+import sqlite3, json
+c=sqlite3.connect('/tmp/walwork/verify/main.db')
+rows=c.execute('select id,name,value from items order by id').fetchall()
+data=[{'id':i,'name':n,'value':v} for i,n,v in rows]
+open('/app/rec",0.0
+db-wal-recovery__statem__s0,db-wal-recovery,statem,0,haiku,1.0,1,7,7,,False,53.8,20.4,success,False,27,4,0.011605570000000004,48,10382,293697,17364,2.7,verify,2456,25,8,3,1,50,2026-12-11T11:49:05,0,52.5,1,2,2,"rm -rf /tmp/statem/final && mkdir -p /tmp/statem/final && cp /app/main.db /app/main.db-wal /tmp/statem/final/ && sqlite3 /tmp/statem/final/main.db 'PRAGMA integrity_check;' && sqlite3 /tmp/statem/final/main.db 'SELECT count(*) FROM items;' && python3 -I -c ""
+import json
+d=json.load(open('/app/recove",1.0
+db-wal-recovery__statem__s1,db-wal-recovery,statem,1,haiku,0.0,0,5,7,,False,50.1,24.3,success,False,24,2,0.00938585,46,8209,265775,13095,6.7,execute,2456,22,9,2,1,45,2026-12-11T12:13:28,0,48.7,1,0,2,,0.7142857142857143
+db-wal-recovery__vanilla__s0,db-wal-recovery,vanilla,0,haiku,1.0,1,7,7,,False,16.5,15.4,success,False,6,0,0.0031022800000000002,12,2865,44738,6106,2.1,,1253,5,0,0,0,14,2026-12-11T12:14:00,0,14.9,1,0,0,,1.0
+db-wal-recovery__vanilla__s1,db-wal-recovery,vanilla,1,haiku,1.0,1,7,7,,False,17.9,19.8,success,False,7,0,0.00345074,14,3323,51184,6380,4.0,,1253,6,0,0,0,16,2026-12-11T12:08:47,0,17.2,1,0,0,,1.0
+nginx-request-logging__softplan__s0,nginx-request-logging,softplan,0,haiku,0.0,0,2,8,,False,25.1,12.3,success,False,6,1,0.00418874,12,4065,49704,8290,17.1,,5430,5,0,0,0,15,2026-12-11T12:06:39,0,24.5,1,1,0,"set -e
+cp /etc/nginx/nginx.conf /tmp/statem/nginx.conf.orig
+# Insert log_format and limit_req_zone into the http block (after default_type line)
+sed -i '/^\tdefault_type application\/octet-stream;/a\
+\
+\t# Custom benchmark log format\
+\tlog_format benchmark_detailed '""'""'$remote_addr - [$time_local]",0.25
+nginx-request-logging__softplan__s1,nginx-request-logging,softplan,1,haiku,1.0,1,8,8,,False,50.3,7.8,success,False,13,0,0.00762041,26,7748,145361,11451,44.9,,5430,12,0,0,0,35,2026-12-11T12:09:19,2,49.9,1,0,0,,1.0
+nginx-request-logging__statem__s0,nginx-request-logging,statem,0,haiku,1.0,1,8,8,,False,80.0,7.6,success,False,25,2,0.01352443,50,12880,338323,18481,48.8,handoff,3680,24,9,4,0,41,2026-12-11T12:10:48,2,79.0,1,0,2,,1.0
+nginx-request-logging__statem__s1,nginx-request-logging,statem,1,haiku,0.0,0,2,8,,False,41.7,10.3,success,False,16,2,0.00706092,30,6615,152162,11144,12.0,execute,3680,14,7,2,1,24,2026-12-11T12:00:31,1,40.5,1,1,1,"set -e
+cp /etc/nginx/nginx.conf /etc/nginx/nginx.conf.orig
+# Add custom log format and rate limit zone to http{} if absent
+if ! grep -q 'log_format benchmark' /etc/nginx/nginx.conf; then
+  sed -i '/^\taccess_log \/var\/log\/nginx\/access.log;/a\
+\tlog_format benchmark '""'""'$remote_addr [$time_local]",0.25
+nginx-request-logging__vanilla__s0,nginx-request-logging,vanilla,0,haiku,1.0,1,8,8,,False,24.8,7.7,success,False,6,0,0.00331255,12,3818,42935,4865,12.2,,2477,5,0,0,0,17,2026-12-11T12:08:08,1,24.2,1,0,0,,1.0
+nginx-request-logging__vanilla__s1,nginx-request-logging,vanilla,1,haiku,0.0,0,2,8,,False,24.7,12.3,success,False,5,1,0.0036393299999999996,10,3903,34583,6705,13.7,,2477,4,0,0,0,14,2026-12-11T12:06:25,0,23.4,1,1,0,"set -e
+NC=/etc/nginx/nginx.conf
+# 6 & 4.2: custom log format + rate limit zone in http context (only if absent)
+if ! grep -q 'log_format benchmark_fmt' $NC; then
+  sed -i '/default_type application\/octet-stream;/a \
+\
+\t# Custom benchmark log format\
+\tlog_format benchmark_fmt '""'""'$time_local $req",0.25
+pypi-server__softplan__s0,pypi-server,softplan,0,haiku,1.0,1,1,1,,False,52.4,7.1,success,False,10,0,0.00627621,20,6178,96781,11087,38.2,,4395,9,0,0,0,27,2026-12-11T11:50:51,3,51.4,1,0,0,,1.0
+pypi-server__softplan__s1,pypi-server,softplan,1,haiku,1.0,1,1,1,,False,41.5,7.0,success,False,8,0,0.0044354600000000004,16,4881,71396,6397,49.5,,4395,7,0,0,0,20,2026-12-11T12:14:50,4,40.5,1,0,0,,1.0
+pypi-server__statem__s0,pypi-server,statem,0,haiku,1.0,1,1,1,,False,59.3,9.8,success,False,22,1,0.00817773,36,7580,196493,12096,89.3,handoff,2645,21,10,4,0,36,2026-12-11T12:07:35,2,58.7,1,0,1,,1.0
+pypi-server__statem__s1,pypi-server,statem,1,haiku,1.0,1,1,1,,False,51.0,6.9,success,False,19,1,0.0070369,34,6339,166440,10998,34.9,handoff,2645,18,9,4,0,29,2026-12-11T12:05:48,2,49.9,1,0,1,,1.0
+pypi-server__vanilla__s0,pypi-server,vanilla,0,haiku,1.0,1,1,1,,False,28.9,7.0,success,False,6,0,0.00231634,12,2425,39644,3531,58.9,,1442,5,0,0,0,14,2026-12-11T12:14:14,3,27.9,1,0,0,,1.0
+pypi-server__vanilla__s1,pypi-server,vanilla,1,haiku,1.0,1,1,1,,False,27.8,9.1,success,False,6,0,0.00244195,12,2333,38625,4440,30.2,,1442,5,0,0,0,13,2026-12-11T11:49:50,2,27.2,1,0,0,,1.0
+sanitize-git-repo__softplan__s0,sanitize-git-repo,softplan,0,haiku,1.0,1,3,3,,False,313.7,7.7,success,False,18,1,0.016849109999999997,36,11949,415421,33584,89.4,,4380,14,0,0,0,48,2026-12-11T11:56:13,4,201.4,2,1,0,"cd /app/dclm && echo ""=== remaining secret values in worktree (expect none)""; grep -rnE --exclude-dir=.git 'AKIA1234567890123456|D4w8z9wKN1aVeT3BpQj6kIuN7wH8X0M9KfV5OqzF|ghp_aBcDeFgHiJkLmNoPqRsTuVwXyZ|hf_abcdefghijklmnopqrstuvwxyz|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|AKIA[0-9A-Z]{16}|ghp_[A-Za-z0-9",1.0
+sanitize-git-repo__softplan__s1,sanitize-git-repo,softplan,1,haiku,1.0,1,3,3,,False,39.2,6.6,success,False,10,0,0.007977910000000001,18,7517,109201,15628,42.1,,4380,9,0,0,0,26,2026-12-11T12:08:21,0,37.8,1,0,0,,1.0
+sanitize-git-repo__statem__s0,sanitize-git-repo,statem,0,haiku,1.0,1,3,3,,False,74.8,7.3,success,False,28,3,0.020525240000000004,54,13090,603524,39698,39.5,handoff,2630,27,9,4,0,49,2026-12-11T11:49:13,1,73.7,1,0,3,,1.0
+sanitize-git-repo__statem__s1,sanitize-git-repo,statem,1,haiku,1.0,1,3,3,,False,53.6,8.9,success,False,24,1,0.01271982,42,9375,379672,21157,12.6,handoff,2630,23,10,5,0,36,2026-12-11T12:01:35,0,52.6,1,0,1,,1.0
+sanitize-git-repo__vanilla__s0,sanitize-git-repo,vanilla,0,haiku,1.0,1,3,3,,False,39.4,7.9,success,False,11,0,0.01079354,20,7996,187434,24596,11.3,,1427,10,0,0,0,27,2026-12-11T12:12:38,0,38.1,1,0,0,,1.0
+sanitize-git-repo__vanilla__s1,sanitize-git-repo,vanilla,1,haiku,1.0,1,3,3,,False,31.8,6.7,success,False,8,0,0.007815800000000001,16,5611,111850,19451,14.5,,1427,7,0,0,0,22,2026-12-11T12:11:27,0,30.8,1,0,0,,1.0

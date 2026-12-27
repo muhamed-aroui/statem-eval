@@ -1,0 +1,16 @@
+trial,task,seed,success,final_state,requests,prompt_tokens_total,input_uncached,cache_read,cache_write,output_tokens_total,cost_usd,first_prompt_tokens,statem_requests,statem_prompt_tokens,statem_output_tokens,statem_context_growth,gate_blocked,stop_blocked,command_rejected,harness_denied,transition,query,stop_allowed
+cancel-async-tasks__statem__s0,cancel-async-tasks,0,1,handoff,29,462502,233,439092,23177,8352,0.13225620000000002,8853,6,89187,1201,2052,0,0,0,0,4,2,1
+cancel-async-tasks__statem__s1,cancel-async-tasks,1,0,handoff,22,293804,177,282606,11021,6505,0.08300459999999998,8853,9,116865,1075,2818,0,0,0,0,4,5,1
+cancel-async-tasks__statem__s2,cancel-async-tasks,2,1,handoff,26,389018,209,373568,15241,8296,0.10952780000000002,8853,6,88346,764,1733,0,0,0,0,4,2,1
+cancel-async-tasks__statem__s3,cancel-async-tasks,3,1,handoff,22,396505,177,375293,21035,13059,0.14507130000000004,8853,7,110041,1308,2366,0,0,0,0,4,3,1
+cancel-async-tasks__statem__s4,cancel-async-tasks,4,0,handoff,21,301176,169,287392,13615,7251,0.09239320000000002,8853,10,142922,1459,3290,0,0,0,0,4,6,1
+db-wal-recovery__statem__s0,db-wal-recovery,0,0,handoff,52,1073888,417,1037028,36443,17045,0.2622308,8926,7,174872,2207,3268,0,0,0,0,4,3,1
+db-wal-recovery__statem__s1,db-wal-recovery,1,0,handoff,70,1808668,561,1767083,41024,23959,0.3791123,8926,10,362523,1459,3161,0,0,0,1,4,5,1
+db-wal-recovery__statem__s2,db-wal-recovery,2,0,handoff,73,1727014,585,1691420,35009,22239,0.35094,8926,12,276519,1577,3700,0,0,0,0,4,8,1
+db-wal-recovery__statem__s3,db-wal-recovery,3,0,handoff,52,1045358,417,1017557,27384,15948,0.23668070000000002,8926,9,230198,1457,2761,0,0,0,0,4,5,1
+db-wal-recovery__statem__s4,db-wal-recovery,4,0,handoff,74,1936249,593,1894742,40914,27141,0.4076002000000001,8926,11,342558,1903,3822,0,0,0,1,4,6,1
+sanitize-git-repo__statem__s0,sanitize-git-repo,0,1,handoff,49,1547271,393,1503371,43507,11974,0.2976141000000001,8931,11,479206,1352,3443,0,0,0,0,4,7,1
+sanitize-git-repo__statem__s1,sanitize-git-repo,1,0,handoff,64,1840040,513,1800331,39196,14354,0.33070810000000006,8931,8,169281,1457,2603,0,0,0,1,4,3,1
+sanitize-git-repo__statem__s2,sanitize-git-repo,2,0,handoff,53,1187588,425,1158087,29076,11434,0.23155569999999998,8931,11,305885,1132,3038,0,0,0,0,4,7,1
+sanitize-git-repo__statem__s3,sanitize-git-repo,3,0,handoff,36,1376407,289,1320245,55873,9211,0.29011450000000005,8931,5,194409,774,1535,0,0,0,0,4,1,1
+sanitize-git-repo__statem__s4,sanitize-git-repo,4,0,handoff,47,991590,377,964691,26522,11607,0.2079251,8931,10,275392,1266,3073,0,0,0,0,4,6,1

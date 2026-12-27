@@ -1,0 +1,2 @@
+1 trials, parallel=2, provider=anthropic, model=claude-haiku-4-5, profile=paper_appendix, budget=2.0
+[done] sanitize-git-repo          statem        s1 reward=0.0 wall=312.5s turns=64 cost=$0.33070810000000006 timeout=False models=['claude-haiku-4-5-20251001'] spent=$0.331

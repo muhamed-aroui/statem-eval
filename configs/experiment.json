@@ -1,0 +1,14 @@
+{
+  "benchmark": "Terminal-Bench 2.1",
+  "benchmark_commit": "12b7565679ce5006230b820666353673a133db93",
+  "tasks": ["configure-git-webserver", "pypi-server", "sanitize-git-repo", "db-wal-recovery", "nginx-request-logging", "cancel-async-tasks"],
+  "arms": ["vanilla", "softplan", "statem"],
+  "seeds": [0, 1],
+  "agent": "claude-code",
+  "model": "haiku",
+  "agent_timeout_sec": 900,
+  "verifier_timeout_sec": 900,
+  "container_memory": "1800m",
+  "container_cpus": 1,
+  "parallel_trials": 2
+}

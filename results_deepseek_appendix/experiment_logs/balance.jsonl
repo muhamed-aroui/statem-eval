@@ -1,0 +1,4 @@
+{"label": "before_validation", "time": "2026-12-13T11:30:36-0500", "balances": [{"currency": "USD", "total_balance": "9.19"}]}
+{"label": "after_validation", "time": "2026-12-13T11:36:07-0500", "balances": [{"currency": "USD", "total_balance": "9.18"}]}
+{"label": "before_run", "time": "2026-12-13T11:36:24-0500", "balances": [{"currency": "USD", "total_balance": "9.18"}]}
+{"label": "after_run", "time": "2026-12-13T12:34:47-0500", "balances": [{"currency": "USD", "total_balance": "8.42"}]}

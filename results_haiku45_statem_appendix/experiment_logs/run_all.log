@@ -1,0 +1,16 @@
+15 trials, parallel=2, provider=anthropic, model=claude-haiku-4-5, profile=paper_appendix, budget=10.0
+[done] cancel-async-tasks         statem        s0 reward=1.0 wall=94.6s turns=29 cost=$0.13225620000000002 timeout=False models=['claude-haiku-4-5-20251001'] spent=$0.132
+[done] db-wal-recovery            statem        s0 reward=0.0 wall=202.9s turns=52 cost=$0.2622308 timeout=False models=['claude-haiku-4-5-20251001'] spent=$0.394
+[done] cancel-async-tasks         statem        s3 reward=1.0 wall=129.7s turns=22 cost=$0.14507130000000004 timeout=False models=['claude-haiku-4-5-20251001'] spent=$0.540
+[done] db-wal-recovery            statem        s4 reward=0.0 wall=312.2s turns=74 cost=$0.4076002000000001 timeout=False models=['claude-haiku-4-5-20251001'] spent=$0.947
+[done] sanitize-git-repo          statem        s0 reward=1.0 wall=137.3s turns=49 cost=$0.2976141000000001 timeout=False models=['claude-haiku-4-5-20251001'] spent=$1.245
+[done] db-wal-recovery            statem        s2 reward=0.0 wall=260.1s turns=73 cost=$0.35094 timeout=False models=['claude-haiku-4-5-20251001'] spent=$1.596
+[done] sanitize-git-repo          statem        s3 reward=0.0 wall=104.2s turns=36 cost=$0.29011450000000005 timeout=False models=['claude-haiku-4-5-20251001'] spent=$1.886
+[done] sanitize-git-repo          statem        s4 reward=0.0 wall=126.1s turns=47 cost=$0.2079251 timeout=False models=['claude-haiku-4-5-20251001'] spent=$2.094
+[done] db-wal-recovery            statem        s3 reward=0.0 wall=185.0s turns=52 cost=$0.23668070000000002 timeout=False models=['claude-haiku-4-5-20251001'] spent=$2.330
+[done] sanitize-git-repo          statem        s1 reward=0.0 wall=90.0s turns=34 cost=$0.2028579 timeout=False models=['claude-haiku-4-5-20251001'] spent=$2.533
+[done] cancel-async-tasks         statem        s4 reward=0.0 wall=239.1s turns=21 cost=$0.09239320000000002 timeout=False models=['claude-haiku-4-5-20251001'] spent=$2.626
+[done] cancel-async-tasks         statem        s1 reward=0.0 wall=72.9s turns=22 cost=$0.08300459999999998 timeout=False models=['claude-haiku-4-5-20251001'] spent=$2.709
+[done] db-wal-recovery            statem        s1 reward=0.0 wall=600.1s turns=69 cost=$0.3791123 timeout=False models=['claude-haiku-4-5-20251001'] spent=$3.088
+[done] cancel-async-tasks         statem        s2 reward=1.0 wall=90.3s turns=26 cost=$0.10952780000000002 timeout=False models=['claude-haiku-4-5-20251001'] spent=$3.197
+[done] sanitize-git-repo          statem        s2 reward=0.0 wall=138.1s turns=53 cost=$0.23155569999999998 timeout=False models=['claude-haiku-4-5-20251001'] spent=$3.429

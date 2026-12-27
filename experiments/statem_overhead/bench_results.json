@@ -1,0 +1,70 @@
+{
+  "python": "3.12.9",
+  "platform": "darwin",
+  "N": 30,
+  "results": [
+    {
+      "op": "python_startup_baseline",
+      "n": 30,
+      "mean_ms": 21.9,
+      "median_ms": 21.4,
+      "min_ms": 20.6,
+      "max_ms": 30.2,
+      "stdev_ms": 2.0
+    },
+    {
+      "op": "start",
+      "n": 30,
+      "mean_ms": 46.4,
+      "median_ms": 43.9,
+      "min_ms": 42.5,
+      "max_ms": 66.0,
+      "stdev_ms": 6.4
+    },
+    {
+      "op": "cur",
+      "n": 30,
+      "mean_ms": 46.5,
+      "median_ms": 41.9,
+      "min_ms": 40.3,
+      "max_ms": 134.8,
+      "stdev_ms": 17.1
+    },
+    {
+      "op": "next",
+      "n": 30,
+      "mean_ms": 45.5,
+      "median_ms": 41.7,
+      "min_ms": 40.6,
+      "max_ms": 107.7,
+      "stdev_ms": 12.4
+    },
+    {
+      "op": "goto_checklist(--yes)",
+      "n": 30,
+      "mean_ms": 47.9,
+      "median_ms": 43.5,
+      "min_ms": 42.4,
+      "max_ms": 140.0,
+      "stdev_ms": 17.8
+    },
+    {
+      "op": "goto_command(true)",
+      "n": 30,
+      "mean_ms": 50.6,
+      "median_ms": 48.6,
+      "min_ms": 46.6,
+      "max_ms": 71.6,
+      "stdev_ms": 5.4
+    },
+    {
+      "op": "history_tail10",
+      "n": 30,
+      "mean_ms": 43.4,
+      "median_ms": 41.7,
+      "min_ms": 40.7,
+      "max_ms": 54.2,
+      "stdev_ms": 3.9
+    }
+  ]
+}

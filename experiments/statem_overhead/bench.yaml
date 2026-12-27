@@ -1,0 +1,21 @@
+name: overhead-bench
+initial: a
+nodes:
+  a:
+    prompt: Node A.
+    before_transfer:
+      type: checklist
+      items:
+        - Item one is done
+        - Item two is done
+  b:
+    prompt: Node B.
+    before_transfer:
+      type: command
+      run: "true"
+      timeout: 10
+edges:
+  - from: a
+    to: b
+  - from: b
+    to: a

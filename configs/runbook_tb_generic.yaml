@@ -1,0 +1,97 @@
+name: tb-generic-task-loop
+# Task-agnostic StateM runbook for Terminal-Bench-style terminal tasks.
+# Written for this independent evaluation (NOT the authors' frozen GPT-5.5 profile,
+# which is not released). Routing uses only task-visible information; no task ids.
+# Checklist gates are agent self-attestation (--yes); the verify->handoff edge also
+# carries one host-executed command gate on a verification receipt inside the container.
+initial: orient
+
+nodes:
+  orient:
+    prompt: |
+      Read the task instruction again and inspect the environment (files, tools, running
+      services, versions) before changing anything. Write the explicit requirements as a
+      numbered list to /tmp/statem/requirements.md inside the task environment: every
+      deliverable, path, port, format, name, and constraint the instruction states.
+      Also note which requirements must still be true AFTER you stop (e.g. services that
+      must keep running, files that must persist).
+    in_hook:
+      type: message
+      text: "Each requirement must be checkable. Implicit requirements (long-running services, exact output formats, preserved data) are the ones most often missed."
+    before_transfer:
+      type: checklist
+      items:
+        - The task instruction was re-read in full
+        - The environment was inspected before any modification
+        - /tmp/statem/requirements.md lists every explicit deliverable and constraint
+
+  plan:
+    prompt: |
+      Write a short plan to /tmp/statem/plan.md: the steps, and for each requirement in
+      /tmp/statem/requirements.md the concrete command you will use to verify it the way
+      the eventual consumer (a user, a client, a test) would exercise it.
+    before_transfer:
+      type: checklist
+      items:
+        - Every requirement has a concrete consumer-facing verification command
+        - Destructive operations are preceded by a backup or a read-only inspection step
+
+  execute:
+    prompt: |
+      Implement the plan. Keep changes scoped to the task. If you discover a new
+      requirement, add it to /tmp/statem/requirements.md.
+    before_transfer:
+      type: checklist
+      items:
+        - All planned steps were carried out
+        - Long-running processes were started detached so they survive the end of the session
+
+  verify:
+    prompt: |
+      Re-run EVERY verification command from /tmp/statem/plan.md from a fresh shell, against
+      the final state of the environment (not against earlier intermediate results).
+      Record each requirement, the command, and its actual output in
+      /tmp/statem/verification.md, ending each requirement's entry with a line that is
+      exactly `=> PASS` or `=> FAIL`. If anything fails, go to repair. Only go to handoff
+      when every requirement passes.
+    before_transfer:
+      type: checklist
+      items:
+        - Every requirement was verified from a fresh shell against the final state
+        - /tmp/statem/verification.md records command output and a `=> PASS` / `=> FAIL` line per requirement
+
+  repair:
+    prompt: |
+      Fix the failing requirement(s) recorded in /tmp/statem/verification.md, then go back
+      to verify. Do not weaken or delete a requirement to make it pass.
+    before_transfer:
+      type: checklist
+      items:
+        - The root cause of each failing requirement was addressed
+
+  handoff:
+    prompt: |
+      The task is complete. Give a brief final summary and stop.
+
+edges:
+  - from: orient
+    to: plan
+    condition: "Requirements are recorded."
+  - from: plan
+    to: execute
+    condition: "The plan and verification commands are written."
+  - from: execute
+    to: verify
+    condition: "Implementation is done."
+  - from: verify
+    to: repair
+    condition: "At least one requirement failed verification."
+  - from: repair
+    to: verify
+    condition: "Fixes are applied and need re-verification."
+  - from: verify
+    to: handoff
+    condition:
+      type: command
+      run: "docker exec \"$TB_CONTAINER\" bash -c 'test -s /tmp/statem/verification.md && test -s /tmp/statem/requirements.md && grep -q \"=> PASS\" /tmp/statem/verification.md && ! grep -q \"=> FAIL\" /tmp/statem/verification.md'"
+      timeout: 30

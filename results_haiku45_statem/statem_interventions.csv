@@ -1,0 +1,2 @@
+trial,success,t_sec,step,kind,state,why,input
+db-wal-recovery__statem__s0,0,271.2,85,command_rejected,repair,Exit code 2 usage: statem ls [-h] [--state-dir STATE_DIR] [--run-id RUN_ID] [--agent-id AGENT_ID] [--agent-role AGENT_ROLE] [--yes] [--json] node statem ls: error: the following arguments are required: node,statem ls --run-id trial

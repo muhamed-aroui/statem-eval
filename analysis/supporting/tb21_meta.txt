@@ -1,0 +1,220 @@
+adaptive-rejection-sampler|medium|scientific-computing|1|2048|10240|0|900.0|900.0|alexgshaw/adaptive-rejection-sampler:20251031|ubuntu:24.04
+
+WORKDIR|7||True
+bn-fit-modify|hard|scientific-computing|1|2048|10240|0|3600.0|3600.0|alexgshaw/bn-fit-modify:20251031|ubuntu:24.04
+
+#|20|curl,apt-get|True
+break-filter-js-from-html|medium|security|1|2048|10240|0|1200.0|1200.0|alexgshaw/break-filter-js-from-html:20251031|python:3.13-slim-bookworm
+
+#|23|wget,pip install,apt-get|True
+build-cython-ext|medium|debugging|1|2048|10240|0|900.0|900.0|alexgshaw/build-cython-ext:20251031|python:3.13-slim-bookworm
+
+WORKDIR|14|pip install,apt-get|True
+build-pmars|medium|software-engineering|1|2048|10240|0|900.0|900.0|alexgshaw/build-pmars:20251031|debian:13.0-slim
+
+RUN|9|apt-get|True
+build-pov-ray|medium|software-engineering|1|2048|10240|0|12000.0|12000.0|alexgshaw/build-pov-ray:20251031|ubuntu:24.04
+
+RUN|16|wget,curl,apt-get|True
+caffe-cifar-10|medium|machine-learning|4|8192|10240|0|3600.0|1200.0|alexgshaw/caffe-cifar-10:20260403|ubuntu:24.04
+
+#|18|wget,curl,apt-get|True
+cancel-async-tasks|hard|software-engineering|1|2048|10240|0|900.0|900.0|alexgshaw/cancel-async-tasks:20251031|python:3.13-slim-bookworm
+WORKDIR|4||True
+chess-best-move|medium|games|1|2048|10240|0|900.0|900.0|alexgshaw/chess-best-move:20251031|ubuntu:24.04
+WORKDIR|15|curl|True
+circuit-fibsqrt|hard|software-engineering|1|2048|10240|0|3600.0|3600.0|alexgshaw/circuit-fibsqrt:20251031|python:3.13-slim-bookworm
+WORKDIR|10|apt-get,gcc|True
+cobol-modernization|easy|software-engineering|1|2048|10240|0|900.0|900.0|alexgshaw/cobol-modernization:20251031|python:3.13-slim-bookworm
+WORKDIR|13|apt-get|True
+code-from-image|medium|software-engineering|1|2048|10240|0|1200.0|1200.0|alexgshaw/code-from-image:20251031|python:3.13-slim-bookworm
+
+WORKDIR|7||True
+compile-compcert|medium|system-administration|2|4096|10240|0|2400.0|2400.0|alexgshaw/compile-compcert:20260403|ubuntu:24.04
+
+#|11||True
+configure-git-webserver|hard|system-administration|1|2048|10240|0|900.0|900.0|alexgshaw/configure-git-webserver:20251031|ubuntu:24.04
+WORKDIR|5||True
+constraints-scheduling|medium|personal-assistant|1|2048|10240|0|1200.0|1200.0|alexgshaw/constraints-scheduling:20251031|ubuntu:24.04
+WORKDIR|14|apt-get|True
+count-dataset-tokens|medium|model-training|1|2048|10240|0|900.0|900.0|alexgshaw/count-dataset-tokens:20251031|python:3.13-slim-bookworm
+WORKDIR|3||True
+crack-7z-hash|medium|security|1|4096|10240|0|1800.0|900.0|alexgshaw/crack-7z-hash:20251031|ubuntu:24.04
+
+#|22|apt-get|True
+custom-memory-heap-crash|medium|debugging|1|2048|10240|0|1800.0|1800.0|alexgshaw/custom-memory-heap-crash:20251031|ubuntu:24.04
+
+#|82|wget,apt-get,gcc|True
+db-wal-recovery|medium|file-operations|1|2048|10240|0|900.0|900.0|alexgshaw/db-wal-recovery:20251031|ubuntu:24.04
+
+RUN|15|apt-get|True
+distribution-search|medium|machine-learning|1|2048|10240|0|3600.0|3600.0|alexgshaw/distribution-search:20251031|python:3.13-slim-bookworm
+WORKDIR|8|pip install,apt-get|True
+dna-assembly|hard|scientific-computing|1|2048|10240|0|1800.0|1800.0|alexgshaw/dna-assembly:20251031|ubuntu:24.04
+WORKDIR|6||True
+dna-insert|medium|scientific-computing|1|4096|10240|0|1800.0|1800.0|alexgshaw/dna-insert:20251031|ubuntu:24.04
+WORKDIR|6||True
+extract-elf|medium|file-operations|1|2048|10240|0|900.0|900.0|alexgshaw/extract-elf:20251031|ubuntu:24.04
+
+#|13|apt-get,gcc|True
+extract-moves-from-video|hard|file-operations|1|2048|10240|0|1800.0|1800.0|alexgshaw/extract-moves-from-video:20260403|ubuntu:24.04
+WORKDIR|4||True
+feal-differential-cryptanalysis|hard|mathematics|1|2048|10240|0|1800.0|1800.0|alexgshaw/feal-differential-cryptanalysis:20251031|python:3.13-slim-bookworm
+
+WORKDIR|8|pip install|True
+feal-linear-cryptanalysis|hard|mathematics|1|2048|10240|0|1800.0|1800.0|alexgshaw/feal-linear-cryptanalysis:20251031|python:3.13-slim-bookworm
+WORKDIR|14|pip install,gcc|True
+filter-js-from-html|medium|security|1|8192|10240|0|1800.0|1800.0|alexgshaw/filter-js-from-html:20251031|python:3.13-slim-bookworm
+
+#|14|amd64,pip install,apt-get|True
+financial-document-processor|medium|data-processing|1|4096|10240|0|1200.0|1200.0|alexgshaw/financial-document-processor:20251031|ubuntu:24.04 as;ubuntu:24.04 AS|21||True
+fix-code-vulnerability|hard|security|1|2048|10240|0|900.0|900.0|alexgshaw/fix-code-vulnerability:20251031|python:3.11-slim
+
+RUN|23|pip install,apt-get|True
+fix-git|easy|software-engineering|1|2048|10240|0|900.0|900.0|alexgshaw/fix-git:20260403|python:3.13-slim-bookworm
+
+WORKDIR|14|apt-get|True
+fix-ocaml-gc|hard|software-engineering|1|2048|10240|0|3600.0|3600.0|alexgshaw/fix-ocaml-gc:20251031|ubuntu:24.04
+WORKDIR|9||True
+gcode-to-text|medium|file-operations|1|2048|10240|0|900.0|900.0|alexgshaw/gcode-to-text:20251031|python:3.13-slim-bookworm
+WORKDIR|6||True
+git-leak-recovery|medium|software-engineering|1|2048|10240|0|900.0|900.0|alexgshaw/git-leak-recovery:20251031|ubuntu:24.04
+WORKDIR|15|apt-get|True
+git-multibranch|medium|system-administration|1|2048|10240|0|900.0|900.0|alexgshaw/git-multibranch:20251031|ubuntu:24.04
+
+#|32|curl,apt-get|True
+gpt2-codegolf|hard|software-engineering|1|8192|10240|0|900.0|900.0|alexgshaw/gpt2-codegolf:20251031|ubuntu:24.04
+WORKDIR|8|curl,apt-get,gcc|True
+headless-terminal|medium|software-engineering|1|2048|10240|0|900.0|900.0|alexgshaw/headless-terminal:20251031|python:3.13-slim-bookworm
+
+WORKDIR|7|apt-get|True
+hf-model-inference|medium|data-science|1|2048|10240|0|900.0|900.0|alexgshaw/hf-model-inference:20260430|python:3.13-slim-bookworm
+WORKDIR|6|torch,pip install|True
+install-windows-3.11|hard|system-administration|2|4096|10240|0|3600.0|3600.0|alexgshaw/install-windows-3.11:20251031|ubuntu:24.04
+
+#|98|qemu,wget,apt-get|True
+kv-store-grpc|medium|software-engineering|1|2048|10240|0|900.0|900.0|alexgshaw/kv-store-grpc:20251031|python:3.13-slim-bookworm
+
+WORKDIR|5||True
+large-scale-text-editing|medium|file-operations|1|2048|10240|0|1200.0|1200.0|alexgshaw/large-scale-text-editing:20251031|python:3.13-slim-bookworm
+
+WORKDIR|15|apt-get|True
+largest-eigenval|medium|mathematics|1|2048|10240|0|900.0|900.0|alexgshaw/largest-eigenval:20251031|python:3.13-slim-bookworm
+
+WORKDIR|10|pip install|True
+llm-inference-batching-scheduler|hard|machine-learning|1|2048|10240|0|1800.0|1800.0|alexgshaw/llm-inference-batching-scheduler:20251031|python:3.13-slim-bookworm
+WORKDIR|7||True
+log-summary-date-ranges|medium|data-processing|1|2048|10240|0|900.0|900.0|alexgshaw/log-summary-date-ranges:20251031|python:3.13-slim-bookworm
+
+WORKDIR|14||True
+mailman|medium|system-administration|1|2048|10240|0|1800.0|1800.0|alexgshaw/mailman:20251031|ubuntu:24.04
+
+WORKDIR|15|apt-get|True
+make-doom-for-mips|hard|software-engineering|1|2048|10240|0|900.0|900.0|alexgshaw/make-doom-for-mips:20251031|python:3.13-slim-bookworm
+WORKDIR|21|curl,apt-get|True
+make-mips-interpreter|hard|software-engineering|1|2048|10240|0|1800.0|1800.0|alexgshaw/make-mips-interpreter:20251031|python:3.13-slim-bookworm
+WORKDIR|24|curl,apt-get,gcc|True
+mcmc-sampling-stan|hard|data-science|4|8192|10240|0|1800.0|1800.0|alexgshaw/mcmc-sampling-stan:20251031|ubuntu:24.04
+
+RUN|18|curl,apt-get|True
+merge-diff-arc-agi-task|medium|debugging|1|4096|10240|0|900.0|900.0|alexgshaw/merge-diff-arc-agi-task:20251031|ubuntu:24.04
+
+WORKDIR|7||True
+model-extraction-relu-logits|hard|mathematics|1|2048|10240|0|900.0|900.0|alexgshaw/model-extraction-relu-logits:20251031|python:3.13-slim-bookworm
+WORKDIR|9|pip install|True
+modernize-scientific-stack|medium|scientific-computing|1|2048|10240|0|600.0|600.0|alexgshaw/modernize-scientific-stack:20251031|python:3.13-slim-bookworm
+WORKDIR|29|wget,curl,pip install,apt-get,gcc|True
+mteb-leaderboard|medium|data-science|1|8192|10240|0|3600.0|3600.0|alexgshaw/mteb-leaderboard:20260430|python:3.10-slim-bookworm
+
+RUN|12|torch,wget,pip install,apt-get,gcc|True
+mteb-retrieve|medium|data-science|1|2048|10240|0|1800.0|1800.0|alexgshaw/mteb-retrieve:20260430|python:3.10-slim-bookworm
+
+RUN|17|torch,wget,pip install,apt-get,gcc|True
+multi-source-data-merger|medium|data-processing|1|2048|10240|0|900.0|900.0|alexgshaw/multi-source-data-merger:20251031|python:3.11-slim
+
+#|19|pip install,apt-get|True
+nginx-request-logging|medium|system-administration|1|2048|10240|0|900.0|900.0|alexgshaw/nginx-request-logging:20251031|python:3.13-slim-bookworm
+WORKDIR|7|pip install,apt-get|True
+openssl-selfsigned-cert|medium|security|1|2048|10240|0|900.0|900.0|alexgshaw/openssl-selfsigned-cert:20251031|python:3.13-slim-bookworm
+WORKDIR|7|apt-get|True
+overfull-hbox|easy|debugging|2|4096|10240|0|750.0|360.0|alexgshaw/overfull-hbox:20260403|ubuntu:24.04
+WORKDIR|13|apt-get|True
+password-recovery|hard|security|1|2048|10240|0|900.0|900.0|alexgshaw/password-recovery:20251031|ubuntu:24.04
+#|20|apt-get|True
+path-tracing|hard|software-engineering|1|2048|10240|0|1800.0|1800.0|alexgshaw/path-tracing:20251031|ubuntu:24.04
+WORKDIR|10|apt-get,gcc|True
+path-tracing-reverse|hard|software-engineering|1|2048|10240|0|1800.0|1800.0|alexgshaw/path-tracing-reverse:20251031|ubuntu:24.04
+WORKDIR|8|curl,apt-get,gcc|True
+polyglot-c-py|medium|software-engineering|1|2048|10240|0|900.0|900.0|alexgshaw/polyglot-c-py:20251031|ubuntu:24.04
+
+WORKDIR|6|gcc|True
+polyglot-rust-c|hard|software-engineering|1|2048|10240|0|900.0|900.0|alexgshaw/polyglot-rust-c:20251031|ubuntu:24.04
+WORKDIR|6||True
+portfolio-optimization|medium|optimization|1|4096|10240|0|3600.0|3600.0|alexgshaw/portfolio-optimization:20251031|python:3.13-slim-bookworm
+WORKDIR|20|pip install,apt-get,gcc|True
+protein-assembly|hard|scientific-computing|1|4096|10240|0|1800.0|1800.0|alexgshaw/protein-assembly:20260403|python:3.13-slim-bookworm
+WORKDIR|8||True
+prove-plus-comm|easy|software-engineering|1|2048|10240|0|900.0|900.0|alexgshaw/prove-plus-comm:20251031|ubuntu:24.04
+
+#|13|apt-get|True
+pypi-server|medium|software-engineering|1|2048|10240|0|900.0|900.0|alexgshaw/pypi-server:20251031|python:3.13-slim-bookworm
+
+RUN|11|curl,pip install|True
+pytorch-model-cli|medium|model-training|1|2048|10240|0|900.0|900.0|alexgshaw/pytorch-model-cli:20251031|python:3.13-slim-bookworm
+WORKDIR|4||True
+pytorch-model-recovery|medium|model-training|1|2048|10240|0|900.0|900.0|alexgshaw/pytorch-model-recovery:20260430|python:3.13-slim-bookworm
+WORKDIR|13|torch,pip install,apt-get|True
+qemu-alpine-ssh|medium|system-administration|1|4096|10240|0|900.0|900.0|alexgshaw/qemu-alpine-ssh:20251031|debian:bullseye-slim 
+
+#|23|x86_64,qemu,wget,apt-get,.iso|True
+qemu-startup|medium|system-administration|1|4096|10240|0|900.0|900.0|alexgshaw/qemu-startup:20251031|debian:bullseye-slim 
+
+#|24|x86_64,qemu,wget,apt-get,.iso|True
+query-optimize|medium|data-science|1|2048|10240|0|900.0|1800.0|alexgshaw/query-optimize:20251031|ubuntu:24.04
+WORKDIR|15|huggingface,curl,apt-get|True
+raman-fitting|medium|scientific-computing|1|2048|10240|0|900.0|900.0|alexgshaw/raman-fitting:20251031|python:3.13-slim-bookworm
+WORKDIR|4||True
+regex-chess|hard|software-engineering|1|2048|10240|0|3600.0|3600.0|alexgshaw/regex-chess:20251031|python:3.13-slim-bookworm
+WORKDIR|5|pip install|True
+regex-log|medium|data-processing|1|2048|10240|0|900.0|900.0|alexgshaw/regex-log:20251031|ubuntu:24.04
+
+WORKDIR|5||True
+reshard-c4-data|medium|data-science|1|2048|10240|0|3600.0|3600.0|alexgshaw/reshard-c4-data:20251031|python:3.13-slim-bookworm
+
+WORKDIR|10||True
+rstan-to-pystan|medium|data-science|4|8192|10240|0|1800.0|1800.0|alexgshaw/rstan-to-pystan:20251031|ubuntu:24.04
+
+RUN|19|apt-get|True
+sam-cell-seg|hard|data-science|1|4096|10240|0|7200.0|7200.0|alexgshaw/sam-cell-seg:20251031|python:3.11
+WORKDIR|12|apt-get|True
+sanitize-git-repo|medium|security|1|2048|10240|0|900.0|900.0|alexgshaw/sanitize-git-repo:20251031|python:3.13-slim-bookworm
+WORKDIR|10|apt-get|True
+schemelike-metacircular-eval|medium|software-engineering|1|2048|10240|0|2400.0|2400.0|alexgshaw/schemelike-metacircular-eval:20251031|python:3.13-slim-bookworm
+WORKDIR|7||True
+sparql-university|hard|data-querying|1|2048|10240|0|900.0|900.0|alexgshaw/sparql-university:20251031|ubuntu:24.04
+
+WORKDIR|8||True
+sqlite-db-truncate|medium|debugging|1|2048|10240|0|900.0|900.0|alexgshaw/sqlite-db-truncate:20251031|python:3.13-slim-bookworm
+
+WORKDIR|6||True
+sqlite-with-gcov|medium|system-administration|1|2048|10240|0|900.0|900.0|alexgshaw/sqlite-with-gcov:20251031|ubuntu:24.04
+WORKDIR|4||True
+torch-pipeline-parallelism|hard|software-engineering|1|8192|10240|0|900.0|900.0|alexgshaw/torch-pipeline-parallelism:20251031|ubuntu:24.04
+WORKDIR|4||True
+torch-tensor-parallelism|hard|software-engineering|1|8192|10240|0|900.0|900.0|alexgshaw/torch-tensor-parallelism:20251031|ubuntu:24.04
+
+WORKDIR|5||True
+train-fasttext|hard|model-training|1|4096|10240|0|3600.0|3600.0|alexgshaw/train-fasttext:20251031|python:3.13-slim-bookworm
+WORKDIR|13|huggingface,wget,pip install,apt-get|True
+tune-mjcf|medium|scientific-computing|1|2048|10240|0|900.0|900.0|alexgshaw/tune-mjcf:20251031|python:3.13-slim-bookworm
+WORKDIR|7|pip install|True
+video-processing|hard|video-processing|1|2048|10240|0|3600.0|3600.0|alexgshaw/video-processing:20251031|python:3.13-slim-bookworm
+WORKDIR|19|pip install,apt-get|True
+vulnerable-secret|medium|security|1|2048|10240|0|900.0|900.0|alexgshaw/vulnerable-secret:20251031|python:3.13-slim-bookworm
+
+#|23|apt-get,gcc|True
+winning-avg-corewars|medium|software-engineering|1|2048|10240|0|3600.0|3600.0|alexgshaw/winning-avg-corewars:20251031|debian:13.0-slim
+
+RUN|31|apt-get|True
+write-compressor|hard|software-engineering|1|2048|10240|0|900.0|900.0|alexgshaw/write-compressor:20251031|ubuntu:24.04
+WORKDIR|9|apt-get,gcc|True
