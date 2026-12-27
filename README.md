@@ -35,8 +35,7 @@ Both runs use the coding-agent runbook from the paper's Appendix A (`--profile p
 | db-wal-recovery | 0/5 | 0/5 |
 | **Total** | **2/15** | **4/15** |
 
-StateM never blocked a step or an early stop in these trials, so enforcement can't explain the difference. It cost 1.4 to
-2.1 times as much per trial, depending on the task. There was no `softplan` arm.
+StateM never blocked a step or an early stop in these trials, so any benefit either came from guidance or from the agent anticipating the gates, not from a gate correcting it, not enough evidence there. It cost 1.4 to 2.1 times as much per trial, depending on the task. There was no `softplan` arm.
 
 **DeepSeek-V4.1-Flash**: all six tasks, 2 trials each
 
